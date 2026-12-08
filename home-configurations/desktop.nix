@@ -39,6 +39,7 @@ in {
       neovim-remote
       nil
       passepartui
+      pi-coding-agent
       pinentry-rofi
       # No longer in nixpkgs
       # rofi-pass

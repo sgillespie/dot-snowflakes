@@ -33,6 +33,7 @@ in {
       # AI-assisted coding agents
       ".claude/CLAUDE.md".source = ../dotfiles/agents/AGENTS.md;
       ".config/opencode/AGENTS.md".source = ../dotfiles/agents/AGENTS.md;
+      ".pi/agent/AGENTS.md".source = ../dotfiles/agents/AGENTS.md;
 
       # irssi configs
       ".irssi/config".source = ../dotfiles/irssi/config;
