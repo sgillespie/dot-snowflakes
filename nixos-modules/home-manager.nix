@@ -1,8 +1,9 @@
-{inputs, ...}: {
+{ inputs, packages, ...}: {
   home-manager = {
     useUserPackages = true;
+
     extraSpecialArgs = {
-      inherit inputs;
+      inherit inputs packages;
     };
 
     users.sgillespie = {

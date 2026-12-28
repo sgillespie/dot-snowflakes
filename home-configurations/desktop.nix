@@ -2,6 +2,7 @@
   config,
   inputs,
   lib,
+  packages,
   pkgs,
   ...
 }: let
@@ -48,6 +49,9 @@ in {
       ventoy-full
 
       inputs.tomato-slicer.packages.${system}."tomato-slicer:exe:tomato-slicer"
+      packages.agent-sandbox-env
+      packages.mk-agent-env
+      packages.agent-sandbox
     ];
   };
 

@@ -10,13 +10,18 @@ in {
       targets.genericLinux.enable = true;
     };
 
-    homeConfigurations."sgillespie@sean-archlinux" = withSystem system ({pkgs, ...}:
+    homeConfigurations."sgillespie@sean-archlinux" = withSystem system ({
+      config,
+      pkgs,
+      ...
+    }:
       inputs.home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
 
         # Pass inputs to home-manager config
         extraSpecialArgs = {
           inherit inputs;
+          inherit (config) packages;
         };
 
         modules = [

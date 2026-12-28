@@ -10,6 +10,7 @@ in {
       #
       specialArgs = {
         inherit inputs;
+        packages = withSystem system ({ config, ...}: config.packages);
       };
 
       modules = [
@@ -25,13 +26,18 @@ in {
       ];
     };
 
-    homeConfigurations."sgillespie@sean-work" = withSystem system ({pkgs, ...}:
+    homeConfigurations."sgillespie@sean-work" = withSystem system ({
+      pkgs,
+      config,
+      ...
+    }:
       inputs.home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
 
         # Pass inputs to home-manager config
         extraSpecialArgs = {
           inherit inputs;
+          inherit (config) packages;
         };
 
         modules = [

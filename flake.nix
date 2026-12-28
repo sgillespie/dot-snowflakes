@@ -46,6 +46,9 @@
         ./per-system/lint.nix
         ./per-system/treefmt.nix
         ./per-system/dev-shell.nix
+        
+        # Packages
+        ./per-system/packages.nix
       ];
     };
 }
