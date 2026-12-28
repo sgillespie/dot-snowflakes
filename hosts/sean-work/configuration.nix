@@ -21,6 +21,7 @@
   networking = {
     hostName = "sean-work";
     networkmanager.enable = true;
+    firewall.checkReversePath = false;
     firewall.trustedInterfaces = [
       "ve-+"
       "incusbr0"
@@ -61,6 +62,10 @@
 
   security.pam.u2f.enable = true;
   environment.etc."u2f_keys".source = ./u2f_keys;
+  environment.systemPackages = with pkgs; [
+    wireguard-tools
+    proton-vpn
+  ];
 
   # This option defines the first version of NixOS you have installed on this particular
   # machine, and is used to maintain compatibility with application data (e.g. databases)
