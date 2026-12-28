@@ -89,6 +89,7 @@
       mako
       neovide
       rofi
+      signal-desktop
       slurp
       spotify
       telegram-desktop
